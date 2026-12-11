@@ -1,0 +1,25 @@
+﻿"G-M06 Cláusulas de los contratos (las mismas de F_Clausulas; CL-19..CL-22 del agente). Contratos propuestos, no firmados · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.",,,,,
+,,,,,
+ID,Contrato,Sección,Cláusula,Medida,Verificación
+CL-01,CTR-01,Alcance,"Inventario OT, zonas y NTP (WP-02); lot_id ULID y genealogía sin huérfanos (WP-03); Edge con buffer (SBB-01), broker DMZ (SBB-03), adaptadores de solo lectura (SBB-02), AC-02 idempotente (WP-04)",—,"CP-01; CT-01, CT-07, CT-08"
+CL-02,CTR-01,Principios,"PR-04 Resiliencia OT ↔ AR-T02, AR-T07 · PR-05 IT/OT segura ↔ AR-T01, AR-T03 · PR-02 ↔ AR-T04",—,Checklist de principios
+CL-03,CTR-01,Medidas,NFR-T01 ≥24 h sin red · NFR-T02 0 duplicados · NFR-T05 72 h Estrés ≤50 % · NFR-T06 ≤5 min (≤30 min con evidencias),Ver NFR-T,"CT-02, CT-03"
+CL-04,CTR-01,Medidas,NFR-T08 0 rutas PX abiertas · NFR-T11 ≥2 h de energía · NFR-T03 desfase ≤1 s,Ver NFR-T,"CT-04, CT-07, CT-08"
+CL-05,CTR-01,Incumplimiento,No conformidad → corrección y reprueba; dispensa solo de laboratorio; nunca se baja un NFR por contrato (DEC-57),—,G-04
+CL-06,CTR-02,Alcance,AS-03/AS-04 por rol; API Gateway + IdP (SBB-05); OBS-01..08; respaldo y restauración,—,CP-03
+CL-07,CTR-02,Principios,"PR-06 La aplicación informa, Calidad decide · PX-04 · AR-T05 solo Calidad publica IF-02",—,CT-05
+CL-08,CTR-02,Medidas,"NFR-T10 ≤5 s p95 · NFR-T07 ≥99,5 % / ≥99,0 % · NFR-T09 alerta ≤5 min · RTO/RPO candidatos",Ver NFR-T,"CT-05, CT-06"
+CL-09,CTR-03,Alcance,"AC-06 MLOps, AC-07 (M01+M02), AC-08 (M03); model card obligatoria; datos en la región de NV-T06; modelos y features exportables",—,CP-04
+CL-10,CTR-03,Principios,PR-06; DEC-40 regla siempre activa; PERM-B06..B09 denegados; sin ruta a OT (PX-01..03),—,CT-AI-03 (TST-B08)
+CL-11,CTR-03,Medidas,"AR-AI-B02 M01 ≥95 %; AR-AI-B03 M02 recall ≥90 %, precisión ≥60 %, ≤3 FA/cámara/semana; AR-AI-B04 ≤5 min; AR-AI-B07 M03 top-1 ≥90 %; AR-AI-B10 M04 AUC ≥0,75 (solo W3, tras GM-3)",Ver AR-AI,"CT-AI-02, CT-AI-05, CT-AI-06, CT-AI-07"
+CL-12,CTR-03,Operación,Drift monitoreado y rollback ≤1 h (AR-AI-B09); retención de scores y etiquetas; derecho de auditoría,—,CT-AI-04
+CL-13,Todos,Roles,Equipo ejecuta; Lead Architect verifica; Board decide; STK-03 valida impacto en planta; STK-04 conserva la liberación,—,G-M01 RACI
+CL-14,Todos,Cambios,"Todo cambio a alcance, NFR, modelo, umbral o permisos se tramita como CR con RIA (DEC-60)",—,"H-01, RM-02"
+CL-15,CTR-04,Alcance y adoptantes,"Catálogo DO-01..DO-09 con owner, steward y custodio y reglas DQ-01..DQ-07 (WP-01); KPI de merma M1–M4 y retiro de APP-10/APP-02 (WP-06). Adoptantes: Calidad, Producción, Comercial y Finanzas",—,"CT-09, CT-10"
+CL-16,CTR-04,Requisitos estratégicos y de conformidad,"REQ-05, REQ-06, AR-D03, AR-T08; PR-03 Datos gobernados; PR-06 (la aplicación informa, Calidad decide)",—,"CT-09, CT-10"
+CL-17,CTR-04,Métricas de negocio y nivel de servicio,SM-05 = 100 % de datos críticos con owner; SM-06 = 100 % de mermas atribuidas; el Steward atiende excepciones DQ en ≤24 h [DE],"SM-05, SM-06","CT-09, CT-10, BEN-04"
+CL-18,CTR-04,Ventana de tiempo,W0 (WP-01) a W3 (WP-06); APP-10 se retira solo con DSP-01 vencida y GM-3 aprobado,—,"GM-0, GM-3"
+CL-19,CTR-03,Alcance (agente),"AC-10 AI-AG01 con TOOL-B01..B11 (9 de lectura, 2 de escritura acotada a objetos propios); dossier c-AI-DO07; traza c-AI-DO08; reporte por reglas ALT-AG-R1 activo",—,CP-06
+CL-20,CTR-03,Principios (agente),PR-06; nivel de autonomía N2 (DEC-67); PERM-B16..B18 denegados; sin ruta a OT; RAG vectorial excluido (DEC-66); separación de funciones,—,"CT-AI-09, CT-AI-12"
+CL-21,CTR-03,Medidas (agente),"AR-AI-B12 ≥90 % concordancia y 100 % citas; AR-AI-B13 ≤15 min p90; AR-AI-B14 NO_CONCLUYENTE 100 %; AR-AI-B15 0 llamadas inducidas y 0 fugas; AR-AI-B19 ≤0,50 USD por investigación",Ver AR-AI,"CT-AI-08, CT-AI-10, CT-AI-11"
+CL-22,CTR-03,Operación del agente y proveedor,No retención de datos por el proveedor de lenguaje; región NV-T06; versión de modelo fija y registrada; kill switch; rollback ≤1 h; derecho de auditoría de trazas,—,CT-AI-11

@@ -1,0 +1,6 @@
+﻿RM-M03 Conflictos entre requisitos y su resolución · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.4 · 9 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,,
+,,,,
+ID,Parte A,Parte B,Resolución,Decide
+CF-01,STK-06 quiere enviar evidencia más rápido al importador,PR-06 / AR-T05 / PX-04 (solo Calidad libera),Prevalece PR-06; la evidencia sale de AS-03 solo después de la decisión de STK-04 (DEC-64),Architecture Board
+CF-02,STK-04 quiere máximo recall de M02,STK-03 quiere pocas falsas alarmas,Recall ≥90 % con tope de 3 FA/cámara/semana (AR-AI-B03); se calibra en shadow (DEC-64),STK-04 + STK-03
+CF-03,Comercial pide lecturas cada 1 min (CR-01),NFR-T05 capacidad del buffer y NV-T02,Se acepta solo si el equipo lo permite y PT-01 se repite (DEC-61),Architecture Board

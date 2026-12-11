@@ -1,0 +1,16 @@
+﻿H-M02 Deuda arquitectónica y KPI de revisión de beneficios (incluye la deuda del agente y de plantillas) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,,,,
+,,,,,,
+ID,Tipo,Descripción,Baseline / meta,Owner,Acción / criterio,Estado
+DEBT-B01,Deuda,"Planillas puente APP-10/APP-02 en paralelo (DSP-01, GAP-T08 Defer)",Retirar en GM-3,Data Steward,SM-03 = 0 % y SM-02 ≥85 % en T2; aprobación del Board,Propuesta
+DEBT-B02,Deuda,"CD-11 conexiones externas diferido; formato de evidencia sin definir (NV-C11, DSP-02)",Definir con STK-08/STK-09,STK-06,Formato acordado → CR,Propuesta
+DEBT-B03,Deuda,"Modelo sin .archimate nativo (GD-05, RSK-12)",Exportar desde Archi,Grupo 03,Importación sin errores y vistas revisadas,Abierta
+DEBT-B04,Deuda,Modelos ML sin histórico etiquetado (GAP-AI01); umbrales didácticos,Una campaña de etiquetas,Owner del modelo,AR-AI-B03 medido en campaña real,Propuesta
+BEN-01,Beneficio,Tiempo para reconstruir el historial,≤35 min,STK-04,Cronometrar P1–P3,Sin medición
+BEN-02,Beneficio,Lotes trazables E1–E7,≥85 %,STK-03,Lotes completos ÷ lotes del piloto,Sin medición
+BEN-05,Beneficio,Quiebres de frío detectados antes del despacho,Recall ≥90 %,STK-03 · STK-04,TST-B02 en shadow,Sin medición
+OBS-ML-01,KPI operativo,Drift de features por punto,"Aviso PSI >0,1; crítico >0,25 [DE]",Owner del modelo,Monitoreo semanal,Propuesto
+OBS-ML-03,KPI operativo,Falsas alarmas por cámara y semana,≤3,STK-03,Reporte semanal,Propuesto
+DEBT-B05,Deuda,Plantillas TOGAF originales de The Open Group no incluidas en 11_Plantillas_Evidencias (se usan como referencia; requieren descarga con registro),Incluir los originales usados,Grupo 03,Descargar y colocar en 11/Plantillas_TOGAF_Originales; actualizar el mapa,Abierta
+DEBT-B06,Deuda,Agente sin conjunto de evaluación con alertas reales de Beta; métricas de BEN-09/10 supuestas,Una campaña en shadow,Owner técnico · STK-04,CT-AI-08 con datos reales,Propuesta
+BEN-09,Beneficio,Tiempo de investigación de una alerta,≤15 min p90,STK-04,OBS-AG-01 en shadow,Sin medición
+OBS-AG-03,KPI operativo,Acciones indebidas del agente,0,STK-07,Continua,Propuesto

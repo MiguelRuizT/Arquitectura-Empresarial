@@ -1,0 +1,26 @@
+﻿Mapa plantilla TOGAF → entregable completado (Guía PC4 §6). Original: ver Plantillas_TOGAF_Originales/LEEME.md (DEBT-B05) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,,
+,,,,
+Plantilla (The Open Group / curso),Entregable,Ruta del entregable completado,Original incluido,Adaptación
+Organizational Model for EA,PRE-01,01_Preliminary/PRE-01_Modelo_organizacional_y_RACI_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Principles,PRE-04,01_Preliminary/PRE-04_Principios_de_arquitectura_v1.5.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Tailored Architecture Framework,PRE-02,01_Preliminary/PRE-02_Marco_adaptado_del_ADM_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Request for Architecture Work,PRE-05,01_Preliminary/PRE-05_Request_for_Architecture_Work_v1.3.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Capability Assessment,A-01,02_Phase_A_Architecture_Vision/A-01_Capability_Assessment_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Vision,A-02,02_Phase_A_Architecture_Vision/A-02_Architecture_Vision_v1.5.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Communications Plan,A-03,02_Phase_A_Architecture_Vision/A-03_Communications_Plan_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Statement of Architecture Work,A-04,02_Phase_A_Architecture_Vision/A-04_Statement_of_Architecture_Work_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Definition Document (Business),B-01,03_Phase_B_Business/B-01_Arquitectura_de_negocio_v1.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Definition Document (Data/Application),C-02,07_Entregables_Integrados/C-02_Architecture_Definition_Document_ADD_PhaseC_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Requirements Specification (C),C-03,07_Entregables_Integrados/C-03_Architecture_Requirements_Specification_ARS_PhaseC_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Template Phases C/D (The Open Group),T-01,06_Phase_D_Technology/T-01_Template_The_Open_Group_Phases_C_D_Completado_v0.3.docx,Sí (T-01),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Definition Document (Technology),T-02,06_Phase_D_Technology/T-02_Architecture_Definition_Document_PhaseD_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Requirements Specification (D),T-03,06_Phase_D_Technology/T-03_Architecture_Requirements_Specification_Refinada_PhaseD_v0.3.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+"ADD (IA transversal, formato IATC Semana 10)",AI-01 / AI-01A,14_IA_Agentica_ML/01_Entregables_TOGAF/AI-01A_ADD_Agente_Investigacion_Frio_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+"ARS (IA, formato IATC Semana 10)",AI-05,14_IA_Agentica_ML/01_Entregables_TOGAF/AI-05_ARS_Gobierno_Riesgos_Roadmap_IA_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Roadmap / Transition Architecture,"E-01, E-03",15_Phase_E_Opportunities_Solutions/01_Entregables/E-03_Transition_Architecture_Roadmap_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Implementation and Migration Plan,F-03,16_Phase_F_Migration_Planning/01_Entregables/F-03_Implementation_Migration_Plan_IMP_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Implementation Governance Model,G-01,18_Phase_G_Implementation_Governance/G-01_Implementation_Governance_Model_v0.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Architecture Contract,"F-06, G-02",18_Phase_G_Implementation_Governance/G-02_Architecture_Contract_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Compliance Assessment,G-03,18_Phase_G_Implementation_Governance/G-03_Compliance_Assessment_v0.7.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Change Request,H-02,19_Phase_H_Architecture_Change_Management/H-02_Change_Request_CR-01_v0.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio
+Requirements Impact Assessment,RM-02,20_Requirements_Management/RM-02_Requirements_Impact_Assessment_CR-01_v0.4.docx,Pendiente (DEBT-B05),Secciones adaptadas al caso Beta; IDs del repositorio

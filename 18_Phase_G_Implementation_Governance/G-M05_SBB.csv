@@ -1,0 +1,15 @@
+﻿G-M05 Solution Building Blocks y su estado (SBB-10/11 del agente) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,,,
+,,,,,
+ID,SBB,ABB,Componentes,Estado,Evidencia de conformidad
+SBB-01,Gateway industrial con buffer persistente,T-ABB-02,"N-T01, N-T02, AT-02",Seleccionado en E (DEC-45); por comprar,"CT-02, CT-04"
+SBB-02,Adaptador CABSA de solo lectura,T-ABB-01,"AC-04, AT-05",Por construir (Reuse del equipo),CT-07; NV-T02
+SBB-03,Broker MQTT 5 en DMZ,T-ABB-03,"T-COMP-07, N-T06",Seleccionado en E (DEC-46),CT-08
+SBB-04,Event store gestionado,T-ABB-04,"T-COMP-04, AT-04",Seleccionado en E (DEC-47),"CT-03, CT-06"
+SBB-05,IdP corporativo + API Gateway,T-ABB-05,"T-COMP-06, T-COMP-08",Por verificar (SUP-F01),CT-05
+SBB-06,Contenedores gestionados,T-ABB-06,"T-COMP-09, AT-03",Seleccionado en E (DEC-48),CT-06
+SBB-07,Núcleo de trazabilidad (Make),ABB-C01..C03,"AC-01, AC-02, AC-03, AC-05",Por construir,"CT-01, CT-05"
+SBB-08,Plataforma ML (Make + Reuse),T-ABB-07,"T-COMP-11..17, AC-06",Por construir (DEC-49),"CT-AI-01, CT-AI-04"
+SBB-09,App móvil offline-first,N-T03,AC-02 (cliente),Por construir,CT-02
+PROTO-01,Prototipo de trazabilidad con importación de Excel (13_producto),ABB-C03 · T-ABB-07,HTML offline con reglas DQ/GR y M01–M03 de referencia,Prototipo de validación; no es SBB de producción,Demostración del oral; datos simulados
+SBB-10,Orquestador del agente con gateway de herramientas,T-ABB-08,"AC-10, T-COMP-18","Por construir (Make, DEC-68)","CT-AI-09, CT-AI-11"
+SBB-11,API de modelo de lenguaje con no retención y región,T-ABB-08,T-COMP-19 (consumidor),"Por contratar (Buy, DEC-68)",CT-AI-10

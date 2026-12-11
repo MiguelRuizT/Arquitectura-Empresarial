@@ -1,0 +1,749 @@
+﻿Inventario de elementos del modelo único v0.8 (746) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,
+,,
+ID,Tipo,Nombre
+id-VS,ValueStream,Asegurar arándano exportable: desde cosecha hasta despacho refrigerado
+id-E1,ValueStream,E1 Cosecha y acondicionamiento en fundo
+id-E2,ValueStream,E2 Recepción y pesaje en planta
+id-E3,ValueStream,E3 Selección y clasificación
+id-E4,ValueStream,E4 Control de calidad e inocuidad
+id-E5,ValueStream,E5 Empaque y etiquetado
+id-E6,ValueStream,E6 Prefrío y cámara frigorífica
+id-E7,ValueStream,E7 Despacho y documentación
+id-CAP-01,Capability,CAP-01 Trazabilidad de lote
+id-CAP-02,Capability,CAP-02 Cadena de frío
+id-CAP-03,Capability,CAP-03 Captura digital en origen
+id-CAP-04,Capability,CAP-04 Calidad con evidencia
+id-CAP-05,Capability,CAP-05 Datos compartidos
+id-CAP-06,Capability,CAP-06 Visibilidad de exportación
+id-STK-01,BusinessActor,STK-01 Gerencia de Operaciones
+id-STK-02,BusinessActor,STK-02 Jefes de Campo / Fundo
+id-STK-03,BusinessActor,STK-03 Supervisores de Planta / Packing
+id-STK-04,BusinessActor,STK-04 Calidad e Inocuidad / Laboratorio
+id-STK-05,BusinessActor,STK-05 Logística y Despacho
+id-STK-06,BusinessActor,STK-06 Oficinas Comerciales
+id-STK-07,BusinessActor,STK-07 TI / OT
+id-STK-08,BusinessActor,STK-08 Importadores internacionales
+id-STK-09,BusinessActor,STK-09 SENASA / Certificadoras
+id-DS,BusinessRole,Data Steward (rol de B-05; candidato STK-04)
+id-P-01,BusinessProcess,P-01 Cosechar y rotular la jaba
+id-P-02,BusinessProcess,P-02 Registrar la hora de corte y crear el lote
+id-P-03,BusinessProcess,P-03 Recepcionar y pesar el lote
+id-P-04,BusinessProcess,P-04 Enfriar la materia prima
+id-P-05,BusinessProcess,P-05 Seleccionar y clasificar la fruta
+id-P-06,BusinessProcess,P-06 Liberar el lote por calidad e inocuidad
+id-P-07,BusinessProcess,P-07 Empacar y etiquetar (dividir o agrupar)
+id-P-08,BusinessProcess,P-08 Enfriar el producto terminado y mantenerlo en cámara
+id-P-09,BusinessProcess,P-09 Armar el pallet y conformar el envío
+id-P-10,BusinessProcess,P-10 Despachar y documentar
+id-P-11,BusinessProcess,P-11 Responder reclamo o auditoría con evidencia
+id-P-12,BusinessProcess,P-12 Gestionar una excepción
+id-BSV-01,BusinessService,BSV-01 Identificación y genealogía del lote
+id-BSV-02,BusinessService,BSV-02 Registro de eventos de condición
+id-BSV-03,BusinessService,BSV-03 Consulta de historia y evidencia
+id-OB-P-01,BusinessObject,Jaba (rótulo)
+id-OT-P-01,BusinessObject,Jaba
+id-OT-P-02,BusinessObject,Lote (ID único)
+id-OB-P-03,BusinessObject,Registro de peso (Excel)
+id-OT-P-03,BusinessObject,Evento de lote
+id-OB-P-04,BusinessObject,Temperatura (planilla)
+id-OT-P-04,BusinessObject,Lectura de frío ligada al lote
+id-OB-P-06,BusinessObject,Liberación
+id-OT-P-06,BusinessObject,Resultado de calidad
+id-OT-P-07,BusinessObject,Vínculo padre/hijo
+id-OT-P-08,BusinessObject,Pallet
+id-OB-P-09,BusinessObject,Pallet (lotes sin registrar)
+id-OT-P-09,BusinessObject,Envío
+id-OB-P-10,BusinessObject,Envío (contenedor)
+id-OB-P-11,BusinessObject,Reclamo
+id-OT-P-11,BusinessObject,Historia del lote
+id-OT-P-12,BusinessObject,"Excepción (tipo, responsable y decisión)"
+id-DRV-01,Driver,DRV-01 Calidad e inocuidad
+id-DRV-02,Driver,DRV-02 Costo
+id-DRV-03,Driver,DRV-03 Trazabilidad y certificación
+id-DRV-04,Driver,DRV-04 Escalabilidad operacional
+id-GOAL-01,Goal,GOAL-01 Preservar condición exportable e inocuidad hasta destino
+id-GOAL-02,Goal,GOAL-02 Reducir la pérdida de valor por rechazo y merma
+id-GOAL-03,Goal,GOAL-03 Evidencia de trazabilidad end-to-end ante certificadoras y clientes
+id-GOAL-04,Goal,GOAL-04 Escalar el volumen manteniendo control operativo
+id-OUT-01,Outcome,OUT-01 ≤2 % de lotes rechazados o devueltos por campaña
+id-OUT-02,Outcome,OUT-02 Historial del lote reconstruido en ≤35 min
+id-OUT-03,Outcome,OUT-03 ≥95 % de lotes corte → enfriamiento ≤45 min
+id-OUT-04,Outcome,OUT-04 100 % de la merma atribuida a etapa y tipo
+id-REQ-01,Requirement,REQ-01 ID único y genealogía de lote
+id-REQ-02,Requirement,REQ-02 Eventos de condición auditables
+id-REQ-04,Requirement,REQ-04 Continuidad operativa y resiliencia OT
+id-REQ-05,Requirement,REQ-05 Stewardship y gobierno del dato
+id-REQ-06,Requirement,REQ-06 KPI compartido y atribución de merma
+id-REQ-03,Requirement,REQ-03 Formato de evidencia para externos
+c-PR-01,Principle,PR-01 Identidad de lote
+c-PR-02,Principle,PR-02 Trazabilidad por diseño
+c-PR-03,Principle,PR-03 Datos gobernados
+c-PR-04,Principle,PR-04 Resiliencia OT
+c-PR-05,Principle,PR-05 IT/OT segura
+c-PR-06,Principle,"PR-06 La aplicación informa, Calidad decide (propuesta)"
+c-AR-D01,Requirement,AR-D01 Referencia inequívoca padre/hijo y código local → un único lot_id
+c-AR-D02,Requirement,"AR-D02 Todo evento con origen, hora con zona, rol y lote; lectura vacía marcada"
+c-AR-D03,Requirement,"AR-D03 Owner, Data Steward y custodio por dato crítico; reglas DQ con medida y meta"
+c-AR-A01,Requirement,"AR-A01 Intercambio por contrato lógico versionado (duplicados, errores, permisos)"
+c-AR-A02,Requirement,AR-A02 Historial consultable por rol sin autoridad de liberar
+c-AR-A03,Requirement,AR-A03 Captura sin conexión y recepción idempotente por event_id
+c-GAP-B01,Gap,GAP-B01 Identidad del lote
+c-GAP-B02,Gap,GAP-B02 Historia dispersa
+c-GAP-B03,Gap,GAP-B03 Dueño del dato
+c-GAP-B04,Gap,GAP-B04 Excepciones
+c-GAP-B05,Gap,GAP-B05 KPI no compartido
+c-GAP-D01,Gap,GAP-D01 Identidad y genealogía del lote
+c-GAP-D02,Gap,GAP-D02 Evento y procedencia del dato (linaje)
+c-GAP-D03,Gap,"GAP-D03 Gobierno del dato: owner, steward y reglas"
+c-GAP-A01,Gap,GAP-A01 Intercambio de datos entre aplicaciones
+c-GAP-A02,Gap,GAP-A02 Consulta del historial y de la evidencia
+c-GAP-A03,Gap,GAP-A03 Captura del evento sin conexión
+c-PL-T0,Plateau,T0 Baseline
+c-PL-T1,Plateau,T1 Piloto (I1 de A-06)
+c-PL-T2,Plateau,T2 Interoperabilidad
+c-PL-T3,Plateau,T3 Target propuesto
+c-CRC-01,WorkPackage,CRC-01 Trazabilidad e identidad end-to-end del lote
+c-CRC-02,WorkPackage,CRC-02 Gobierno del dato y Stewardship de lote
+c-CRC-03,WorkPackage,CRC-03 Resiliencia operativa y captura OT desconectada
+c-CRC-04,WorkPackage,CRC-04 KPI compartido y atribución de merma por etapa
+c-D-RC01,WorkPackage,"D-RC01 Gobierno, calidad y linaje del dato"
+c-D-RC02,WorkPackage,D-RC02 Identidad y genealogía del lote
+c-A-RC01,WorkPackage,"A-RC01 Contratos de eventos, ingesta y continuidad"
+c-A-RC02,WorkPackage,A-RC02 Consulta autorizada del historial
+c-SRC-01,DataObject,SRC-01 Rótulo de jaba (papel)
+c-SRC-02,DataObject,SRC-02 Registro de recepción y pesaje (Excel)
+c-SRC-03P,DataObject,SRC-03 Planilla horaria de temperatura (Excel)
+c-SRC-03C,DataObject,SRC-03 Conciliación pallet–envío (Excel)
+c-SRC-04,DataObject,SRC-04 Registro de laboratorio (código de muestra)
+c-SRC-05,DataObject,SRC-05 Lecturas de termometría (ID de equipo + hora)
+c-SRC-06,DataObject,SRC-06 Corrida de selección (ID de corrida)
+c-SRC-07E,DataObject,SRC-07 Etiqueta PTI y N° de pallet
+c-SRC-07D,DataObject,SRC-07 Documentos de despacho (N° de contenedor)
+c-DO-01,DataObject,DO-01 Lote
+c-DO-02,DataObject,DO-02 EventoLote
+c-DO-03,DataObject,DO-03 GenealogíaLote
+c-DO-04,DataObject,DO-04 ResultadoCalidad
+c-DO-05,DataObject,DO-05 LecturaTemperatura
+c-DO-06,DataObject,DO-06 Contenedor
+c-DO-07,DataObject,DO-07 ReferenciaLocal
+c-DO-08,DataObject,DO-08 ExcepciónOperativa
+c-DO-09,DataObject,DO-09 Reclamo (propuesto)
+c-DO-HIST,DataObject,Historial de lote (producto de datos)
+c-APP-01,ApplicationComponent,APP-01 Registro de cosecha y rótulo de jaba
+c-APP-02,ApplicationComponent,APP-02 Excel de recepción y pesaje
+c-APP-03,ApplicationComponent,"APP-03 Línea de selección (Color/Soft Sorter, calibradora)"
+c-APP-04,ApplicationComponent,"APP-04 Pesadoras, etiquetado y paletizado"
+c-APP-05,ApplicationComponent,APP-05 Registro de Calidad y laboratorio
+c-APP-06,ApplicationComponent,APP-06 Termometría CABSA
+c-APP-07,ApplicationComponent,APP-07 Termoregistros de ruta
+c-APP-08,ApplicationComponent,APP-08 VUCE / SENASA (externo)
+c-APP-09,ApplicationComponent,APP-09 ERP / WMS corporativo [NV]
+c-APP-10,ApplicationComponent,APP-10 Conciliación manual pallet–envío
+c-AC-01,ApplicationComponent,AC-01 Identidad y genealogía de lote
+c-AC-02,ApplicationComponent,AC-02 Ingesta de eventos de lote
+c-AC-03,ApplicationComponent,AC-03 Historial y evidencia de lote
+c-AC-04,ApplicationComponent,AC-04 Adaptadores de integración
+c-AC-05,ApplicationComponent,AC-05 Catálogo y reglas de calidad del dato
+c-AS-01,ApplicationService,AS-01 Asignación y consulta de identidad y genealogía
+c-AS-02,ApplicationService,AS-02 Registro de evento de lote
+c-AS-03,ApplicationService,AS-03 Consulta autorizada del historial de lote
+c-AS-04,ApplicationService,AS-04 Consulta de estado de Calidad (solo lectura)
+c-AS-05,ApplicationService,AS-05 Validación de reglas de calidad del dato
+c-IF-01,ApplicationInterface,IF-01 EventoFraccionamiento v1
+c-IF-02,ApplicationInterface,IF-02 ResultadoCalidad v1
+c-IF-03,ApplicationInterface,IF-03 LecturaTemperatura v1
+c-IF-04,ApplicationInterface,IF-04 EventoEtapa v1
+c-AF-01,ApplicationFunction,"Normalizar, validar y correlacionar eventos"
+c-ABB-C01,Grouping,ABB-C01 Identidad y genealogía
+c-ABB-C02,Grouping,ABB-C02 Ingesta de eventos idempotente
+c-ABB-C03,Grouping,ABB-C03 Historial y evidencia
+d-LOC-T01,Location,"LOC-T01 Fundos de cosecha (42 fundos en Olmos, Jayanca, Motupe e Ica)"
+d-LOC-T02,Location,LOC-T02 Planta de packing Olmos (Lambayeque)
+d-LOC-T03,Location,LOC-T03 Planta de packing Jayanca (Lambayeque)
+d-LOC-T04,Location,LOC-T04 Planta de packing Ica
+d-LOC-T05,Location,LOC-T05 Cámaras frigoríficas (en cada planta)
+d-LOC-T06,Location,LOC-T06 Túneles de prefrío (en cada planta)
+d-LOC-T07,Location,LOC-T07 Puerto de Chancay / Callao y aeropuerto Jorge Chávez
+d-LOC-T08,Location,LOC-T08 Oficinas corporativas Lima
+d-LOC-T09,Location,LOC-T09 Nube (SaaS actual y servicios Target)
+d-TB-01,Device,TB-01 Celulares y radios de campo
+d-TB-02,Device,TB-02 PC de planta con Excel (recepción y conciliación)
+d-TB-03,CommunicationNetwork,TB-03 Red de planta sin segmentación verificada
+d-TB-04,CommunicationNetwork,"TB-04 Enlace WAN de planta (único, sin respaldo conocido)"
+d-TB-05,SystemSoftware,TB-05 Software de termometría CABSA (estación local)
+d-TB-06,TechnologyService,TB-06 Portal SaaS X-SENSE (termoregistros de ruta)
+d-TB-07,TechnologyService,TB-07 Portal VUCE (SNS022) · servicio externo
+d-TB-08,Device,TB-08 PC de Calidad y laboratorio (registro propio; LIMS no verificado)
+d-N-T01,Device,N-T01 Edge Gateway industrial
+d-N-T02,Device,N-T02 Edge de reserva
+d-N-T03,Device,N-T03 Terminal móvil rugerizado offline-first con lector de código/RFID
+d-N-T04,Device,N-T04 Router WAN con respaldo móvil
+d-N-T05,Device,N-T05 Firewall de segmentación OT/DMZ
+d-N-T06,Node,"N-T06 Nodo DMZ (broker, proxy, bastión, registro, NTP)"
+d-N-T07,Device,N-T07 HMI/SCADA y estación CABSA
+d-N-T08,Device,"N-T08 PLC, sorter, pesadoras y termógrafos"
+d-N-T09,Node,N-T09 Servidores y PC de oficina
+d-N-T10,Node,N-T10 Capacidad gestionada en la nube
+d-N-T11,Device,N-T11 Puesto de Calidad
+d-N-T12,Device,N-T12 UPS para L1 a L3.5
+d-T-COMP-01,Node,T-COMP-01 Edge Gateway industrial resiliente (store-and-forward)
+d-T-COMP-02,Device,T-COMP-02 PLC industrial (refrigeración y túnel)
+d-T-COMP-03,SystemSoftware,T-COMP-03 HMI/SCADA de planta
+d-T-COMP-04,SystemSoftware,T-COMP-04 Event store e historian (eventos y series de tiempo)
+d-T-COMP-05,SystemSoftware,"T-COMP-05 Data platform analítica (metadatos, calidad del dato)"
+d-T-COMP-06,SystemSoftware,T-COMP-06 API Gateway
+d-T-COMP-07,SystemSoftware,T-COMP-07 Broker de mensajería industrial (DMZ local + ingesta en la nube)
+d-T-COMP-08,SystemSoftware,T-COMP-08 Servicio de identidad (OIDC) y gestión de roles
+d-T-COMP-09,SystemSoftware,T-COMP-09 Plataforma de alojamiento de aplicaciones (AC-01..AC-05 y APP-05)
+d-T-COMP-10,CommunicationNetwork,T-COMP-10 Red OT segmentada (zonas y conduits)
+d-NET-DMZ,CommunicationNetwork,Red DMZ industrial (L3.5)
+d-NET-WAN,CommunicationNetwork,WAN de planta con respaldo móvil
+d-NET-CAMPO,CommunicationNetwork,Wi-Fi de planta o red celular de campo
+d-NET-IT,CommunicationNetwork,Red IT empresa (Lima y puestos de Calidad)
+d-ZT-01,Grouping,ZT-01 OT Control (L1)
+d-ZT-02,Grouping,ZT-02 OT Supervisión (L2)
+d-ZT-03,Grouping,ZT-03 OT Industrial / Edge (L3)
+d-ZT-04,Grouping,ZT-04 DMZ Industrial (L3.5)
+d-ZT-05,Grouping,ZT-05 IT Empresa (L4)
+d-ZT-06,Grouping,ZT-06 Cloud (L4+)
+d-ZT-07,Grouping,ZT-07 Campo (L0–L1)
+d-CD-01,Path,CD-01 ZT-01 → ZT-02 · Estado de PLC a HMI/SCADA (ya existe)
+d-CD-02,Path,CD-02 ZT-02 → ZT-03 · Lecturas de refrigeración y túnel
+d-CD-03,Path,CD-03 ZT-01 → ZT-03 · Lecturas de termógrafos CABSA (CRD-05)
+d-CD-04,Path,CD-04 ZT-01 → ZT-03 · Datos por lote de selectora y pesadoras (NV-C02)
+d-CD-05,Path,"CD-05 ZT-07 → ZT-03 · Eventos capturados en fundo (corte, rótulo, ingr"
+d-CD-06,Path,"CD-06 ZT-07 → ZT-04 · Los mismos eventos, por red celular donde exista"
+d-CD-07,Path,CD-07 ZT-03 → ZT-04 · Eventos y lecturas del Edge al broker local
+d-CD-08,Path,CD-08 ZT-04 → ZT-06 · Entrega al broker de ingesta en la nube
+d-CD-09,Path,CD-09 ZT-05 → ZT-04 · Gestión remota autorizada (mantenimiento de frío
+d-CD-10,Path,"CD-10 ZT-05 → ZT-06 · Consulta de historial por rol (AS-03, AS-04); Ca"
+d-CD-11,Path,CD-11 Externos → ZT-06 · Evidencia por lote para importador o certificado
+d-PX-01,Constraint,"PX-01 Prohibido: Nube (ZT-06) → PLC (ZT-01), directa"
+d-PX-02,Constraint,"PX-02 Prohibido: IT Empresa (ZT-05) → OT Control (ZT-01), directa"
+d-PX-03,Constraint,PX-03 Prohibido: Edge (ZT-03) escribe en PLC o SCADA
+d-PX-04,Constraint,"PX-04 Prohibido: Cualquier consumidor (ERP, Logística, Comercial, API) cambia el estado de liberación"
+d-T-SVC-01,TechnologyService,T-SVC-01 Captura de evento industrial (lectura OT de solo lectura)
+d-T-SVC-02,TechnologyService,T-SVC-02 Persistencia de eventos y series de tiempo
+d-T-SVC-03,TechnologyService,T-SVC-03 Historial de lote consultable
+d-T-SVC-04,TechnologyService,T-SVC-04 Identidad y autorización por rol
+d-T-SVC-05,TechnologyService,T-SVC-05 Mensajería segura IF-01..IF-04
+d-T-SVC-06,TechnologyService,T-SVC-06 Alojamiento de aplicaciones
+d-T-SVC-07,TechnologyService,T-SVC-07 Tiempo sincronizado (NTP seguro)
+d-T-SVC-08,TechnologyService,T-SVC-08 Observabilidad de interfaces y nodos
+d-AT-01,Artifact,AT-01 Esquemas versionados IF-01..IF-04 (JSON Schema)
+d-AT-02,Artifact,"AT-02 Cola persistente del Edge (buffer ≥24 h, diseño 72 h)"
+d-AT-03,Artifact,AT-03 Paquete de despliegue de los componentes AC-01..AC-05
+d-AT-04,Artifact,AT-04 Registro inmutable de eventos de lote
+d-AT-05,Artifact,AT-05 Adaptador de solo lectura por equipo (AC-04)
+d-TP-01,TechnologyProcess,TP-01 Lectura física del sensor Pt100
+d-TP-02,TechnologyProcess,TP-02 Normalización en SCADA
+d-TP-03,TechnologyProcess,TP-03 Lectura y publicación por el adaptador
+d-TP-04,TechnologyProcess,TP-04 Retención si no hay WAN
+d-TP-05,TechnologyProcess,TP-05 Cruce IT/OT
+d-TP-06,TechnologyProcess,TP-06 Recepción idempotente
+d-TP-07,TechnologyProcess,TP-07 Correlación por intervalo
+d-TP-08,TechnologyProcess,TP-08 Escritura en el historial
+d-TP-09,TechnologyProcess,TP-09 Consulta autorizada
+d-TP-10,TechnologyProcess,TP-10 Decisión de Calidad
+d-FT-01,TechnologyEvent,"FT-01 Cae la WAN de una planta (6 h, 24 h o 72 h)"
+d-FT-02,TechnologyEvent,FT-02 El broker o la nube entrega 200 eventos duplicados
+d-FT-03,TechnologyEvent,FT-03 Se sospecha compromiso de la DMZ
+d-FT-04,TechnologyEvent,FT-04 API de historial no disponible
+d-FT-05,TechnologyEvent,FT-05 Reloj de un nodo desfasado o sin NTP
+d-AMB-01,Grouping,AMB-01 Desarrollo (dev)
+d-AMB-02,Grouping,AMB-02 Pruebas (test) y banco OT
+d-AMB-03,Grouping,AMB-03 Producción (prod)
+d-T-STD-01,Constraint,T-STD-01 ISA-95 (IEC 62264)
+d-T-STD-02,Constraint,T-STD-02 ISA/IEC 62443
+d-T-STD-03,Constraint,T-STD-03 OPC UA (IEC 62541)
+d-T-STD-04,Constraint,T-STD-04 MQTT 5.0 / AMQP 1.0
+d-T-STD-05,Constraint,T-STD-05 TLS 1.3 con autenticación mutua
+d-T-STD-06,Constraint,T-STD-06 ISO 8601 con UTC en event_id
+d-T-STD-07,Constraint,T-STD-07 RBAC/ABAC con mínimo privilegio
+d-T-STD-08,Constraint,T-STD-08 ULID 128-bit con prefijo de fundo para lot_id en origen
+d-T-STD-09,Constraint,T-STD-09 ArchiMate 3.1 Open Exchange XML
+d-T-STD-10,Constraint,"T-STD-10 GLOBALG.A.P., BRCGS, HACCP y requisitos SENASA"
+d-T-STD-11,Constraint,T-STD-11 NTP seguro (NTS) en nodos L2/L3
+d-T-STD-12,Constraint,T-STD-12 JSON Schema versionado
+d-AR-T01,Requirement,"AR-T01 Cada equipo OT del alcance deberá entregar sus lecturas al Edge en solo lectura,…"
+d-AR-T02,Requirement,AR-T02 La captura y el envío de eventos deberán continuar ≥24 h sin red y reenviarse si…
+d-AR-T03,Requirement,"AR-T03 Todo cruce IT↔OT deberá pasar por la DMZ industrial por un conduit registrado, c…"
+d-AR-T04,Requirement,AR-T04 Todo nodo L2/L3 deberá sincronizar su reloj por NTP seguro y todo evento deberá …
+d-AR-T05,Requirement,AR-T05 El acceso a historial y a ResultadoCalidad deberá autenticarse por rol; solo el …
+d-AR-T06,Requirement,AR-T06 Cada interfaz IF-01 a IF-04 y cada nodo crítico deberá exponer métricas con aler…
+d-AR-T07,Requirement,"AR-T07 Edge, red y firewall de cada planta deberán operar ≥2 h sin energía de red y con…"
+d-AR-T08,Requirement,"AR-T08 Las planillas puente (APP-10, APP-02) deberán retirarse solo después de validar …"
+d-NFR-T01,Requirement,NFR-T01 Resiliencia OT: ≥24 h sin red y sin pérdida de eventos
+d-NFR-T02,Requirement,NFR-T02 Idempotencia extremo a extremo: 0 duplicados tras el reenvío
+d-NFR-T03,Requirement,NFR-T03 Trazabilidad temporal: UTC en event_id; desfase ≤1 s en L2/L3 o evento marcado
+d-NFR-T04,Requirement,NFR-T04 Autenticación mutua IT/OT: 100 % de los cruces con TLS 1.3 mutuo
+d-NFR-T05,Requirement,NFR-T05 Capacidad del buffer: 72 h en Estrés con ocupación ≤50 %
+d-NFR-T06,Requirement,NFR-T06 Recuperación tras reconexión: Eventos y lecturas de 24 h en ≤5 min; con evidencias ≤30 min (2 Mbps)
+d-NFR-T07,Requirement,"NFR-T07 Disponibilidad de ingesta y consulta: Ingesta ≥99,5 % y consulta ≥99,0 % mensual en campaña [DE]"
+d-NFR-T08,Requirement,NFR-T08 Aislamiento IT/OT: 0 rutas PX-01 a PX-04 abiertas
+d-NFR-T09,Requirement,NFR-T09 Observabilidad: 100 % de IF-01 a IF-04 con métrica; alerta en ≤5 min
+d-NFR-T10,Requirement,NFR-T10 Tiempo de consulta técnica: Historial de un lote en ≤5 s (p95) con el servicio activo
+d-NFR-T11,Requirement,NFR-T11 Energía de respaldo: ≥2 h de autonomía en L2–L3.5
+d-GAP-T01,Gap,GAP-T01 Equipos OT sin salida unificada por lote
+d-GAP-T02,Gap,GAP-T02 Sin captura ni envío resiliente ante caída de red
+d-GAP-T03,Gap,GAP-T03 Sin segmentación IT/OT verificable
+d-GAP-T04,Gap,GAP-T04 Sin fuente de tiempo común
+d-GAP-T05,Gap,GAP-T05 Sin identidad técnica ni acceso por rol
+d-GAP-T06,Gap,GAP-T06 Interfaces no observables
+d-GAP-T07,Gap,GAP-T07 Energía y enlace de sitios de campo y planta
+d-GAP-T08,Gap,GAP-T08 Planillas como único puente de integración
+d-T-ABB-01,Grouping,T-ABB-01 Captura industrial (adquisición OT)
+d-T-ABB-02,Grouping,T-ABB-02 Gateway industrial resiliente (store-and-forward)
+d-T-ABB-03,Grouping,T-ABB-03 Mensajería segura IT/OT (broker en DMZ)
+d-T-ABB-04,Grouping,T-ABB-04 Plataforma de eventos y series de tiempo
+d-T-ABB-05,Grouping,T-ABB-05 Exposición y control de acceso (API Gateway + IAM)
+d-T-ABB-06,Grouping,T-ABB-06 Alojamiento de aplicaciones de negocio
+d-T-RC01,WorkPackage,"T-RC01 Inventario OT, zonas y reglas base (Ola 0 · P0)"
+d-T-RC02,WorkPackage,T-RC02 Edge offline e integración OT piloto (Ola 1 · P1)
+d-T-RC03,WorkPackage,"T-RC03 Observabilidad, acceso y recuperación (Ola 1 a 2 · P1)"
+ai-ROL-STEW,BusinessRole,Data Steward (revisor HITL de AI-M03)
+ai-ROL-OWNER,BusinessRole,Owner del modelo ML (en STK-07)
+ai-BP-INV,BusinessProcess,Investigar alerta de frío priorizada (HOTL)
+ai-BP-REV,BusinessProcess,Revisar correspondencia sugerida (HITL)
+ai-BP-HOLD,BusinessProcess,"Decidir HOLD / liberación en APP-05 (HITL, PR-06)"
+ai-AC-06,ApplicationComponent,AC-06 Pipeline MLOps
+ai-AC-07,ApplicationComponent,AC-07 Inferencia de telemetría (AI-M01 + AI-M02)
+ai-AC-08,ApplicationComponent,AC-08 Asistente de correspondencias (AI-M03)
+ai-SW-02,ApplicationComponent,SW-02 Worker de features (stream)
+ai-SW-04,ApplicationComponent,SW-04 Pipeline de entrenamiento
+ai-SW-05,ApplicationComponent,SW-05 Registro de modelos y experimentos
+ai-SW-06a,ApplicationComponent,SW-06a Inferencia streaming M01→M02
+ai-SW-06b,ApplicationComponent,SW-06b API de inferencia M03 (M04 ola 2)
+ai-SW-07,ApplicationComponent,SW-07 Servicio de alertas
+ai-SW-08,ApplicationComponent,"SW-08 Monitoreo ML (drift, métricas)"
+ai-SW-09,ApplicationComponent,"SW-09 Consolas web ML (STK-03, Steward, Owner)"
+ai-SW-10,ApplicationComponent,SW-10 API de etiquetas y revisión
+ai-AS-06,ApplicationService,AS-06 Validación inteligente de lecturas
+ai-AS-07,ApplicationService,AS-07 Scoring de anomalías de frío
+ai-AS-08,ApplicationService,AS-08 Sugerencia de correspondencia
+ai-AS-09,ApplicationService,AS-09 Registro de revisión / etiqueta
+ai-IF-ML,ApplicationInterface,API ML /ml/v1 (solo rutas de §5.2)
+ai-DO01,DataObject,c-AI-DO01 DatasetEntrenamiento
+ai-DO02,DataObject,c-AI-DO02 EtiquetaIncidente
+ai-DO03,DataObject,c-AI-DO03 ConjuntoFeatures
+ai-DO04,DataObject,c-AI-DO04 ScoreAnomalía
+ai-DO05,DataObject,c-AI-DO05 RegistroModelo (model card)
+ai-DO06,DataObject,c-AI-DO06 SugerenciaCorrespondencia
+ai-TC-11,SystemSoftware,T-COMP-11 Feature store y stream (Feast + Redis / worker Python)
+ai-TC-12,SystemSoftware,T-COMP-12 Registro de modelos (MLflow)
+ai-TC-13,SystemSoftware,T-COMP-13 Orquestador de pipelines (Prefect/Airflow)
+ai-TC-14,SystemSoftware,"T-COMP-14 Runtime de servicios ML (Kubernetes, contenedores)"
+ai-TC-15,SystemSoftware,T-COMP-15 Monitoreo ML (Evidently + Prometheus/Grafana)
+ai-TC-16,SystemSoftware,T-COMP-16 Hosting de consolas web
+ai-TC-17,SystemSoftware,T-COMP-17 CI/CD y GitOps (Actions + Argo CD)
+ai-KAFKA,SystemSoftware,Kafka (topics beta.ot.* y beta.ml.*)
+ai-OBJ,SystemSoftware,"Almacén de objetos S3 (datasets Parquet, artefactos)"
+ai-TABB07,TechnologyService,T-ABB-07 Plataforma de ML (servicio)
+ai-TS-FEAT,TechnologyService,Servicio de features online/offline
+ai-TS-SERV,TechnologyService,Servicio de serving de modelos
+ai-TS-TRAIN,TechnologyService,Servicio de entrenamiento y registro
+ai-TS-MON,TechnologyService,Servicio de monitoreo ML (→ T-SVC-08)
+ai-ART-M01,Artifact,Artefacto modelo AI-M01 (versión champion)
+ai-ART-M02,Artifact,Artefacto modelo AI-M02 (champion + shadow)
+ai-ART-M03,Artifact,Artefacto modelo AI-M03
+ai-CN-NOOT,Constraint,"Sin ruta de escritura a OT (PX-01..PX-03, NFR-T08)"
+ai-CN-PR06,Constraint,"PR-06 La aplicación informa, Calidad decide (sin ruta a IF-02 / DO-04)"
+ai-P1,ApplicationProcess,1 Preparar dataset (split temporal)
+ai-P2,ApplicationProcess,2 Entrenar y registrar CANDIDATO
+ai-P3,ApplicationProcess,3 Gate QA automático (AR-AI-B03)
+ai-P4,ApplicationProcess,4 Shadow una campaña
+ai-P5,ApplicationProcess,5 Gate negocio (Owner + STK-04)
+ai-P6,ApplicationProcess,6 Champion en producción
+ai-P7,ApplicationProcess,7 Monitorear drift y desempeño
+ai-P8,ApplicationProcess,8 Rollback / reentrenar
+ai-T-ABB-07,Grouping,"T-ABB-07 Plataforma de ML (datasets, features, registro, serving, monitoreo)"
+ai-AC-09,ApplicationComponent,"AC-09 Riesgo de rechazo (AI-M04, ola 2)"
+ai-M01,ApplicationFunction,AI-M01 Validador de lecturas
+ai-M02,ApplicationFunction,AI-M02 Detector de anomalías de frío
+ai-M03,ApplicationFunction,AI-M03 Sugeridor de correspondencias
+ai-M04,ApplicationFunction,AI-M04 Riesgo de rechazo (ola 2)
+ai-OP-B01,Assessment,"AI-OP-B01 Anomalías de cadena de frío (AI-M02) · 3,60"
+ai-OP-B02,Assessment,"AI-OP-B02 Calidad de lecturas, reloj y flujo (AI-M01) · 3,70"
+ai-OP-B03,Assessment,"AI-OP-B03 Matching de códigos locales (AI-M03) · 3,55"
+ai-OP-B04,Assessment,"AI-OP-B04 Riesgo de rechazo/merma (AI-M04) · 2,85"
+ai-OP-B05,Assessment,"AI-OP-B05 Predicción de cortes de red/energía · 2,00"
+ai-AR-AI-B01,Requirement,"AR-AI-B01 Todo score o sugerencia trazable a modelo, dataset, features y umbral"
+ai-AR-AI-B02,Requirement,AR-AI-B02 M01 marca sin alterar; recall de fallas inyectadas
+ai-AR-AI-B03,Requirement,AR-AI-B03 M02 en campaña no vista
+ai-AR-AI-B04,Requirement,AR-AI-B04 Latencia de alerta
+ai-AR-AI-B05,Requirement,AR-AI-B05 Degradación segura
+ai-AR-AI-B06,Requirement,"AR-AI-B06 El ML no cambia estados QA, DO-07, reglas ni OT"
+ai-AR-AI-B07,Requirement,AR-AI-B07 M03: precisión y aprobación humana
+ai-AR-AI-B08,Requirement,AR-AI-B08 Toda alerta se cierra con etiqueta humana
+ai-AR-AI-B09,Requirement,AR-AI-B09 Drift y reversión
+ai-AR-AI-B10,Requirement,AR-AI-B10 M04 solo con KPI aprobado
+ai-AI-R-B01,Assessment,"AI-R-B01 Drift (campaña, variedad, planta, equipo)"
+ai-AI-R-B02,Assessment,AI-R-B02 Falsos negativos de M02
+ai-AI-R-B03,Assessment,AI-R-B03 Fatiga por falsas alarmas
+ai-AI-R-B04,Assessment,AI-R-B04 M01 enmascara un quiebre real como sensor defectuoso
+ai-AI-R-B05,Assessment,AI-R-B05 M03 une mal dos códigos
+ai-AI-R-B06,Assessment,AI-R-B06 Etiquetas sesgadas o incompletas
+ai-AI-R-B07,Assessment,AI-R-B07 Automatización excesiva
+ai-AI-R-B08,Assessment,AI-R-B08 Datos insuficientes al inicio
+ai-AI-R-B09,Assessment,AI-R-B09 Dependencia de proveedor o región
+ai-PERM-B01,Constraint,PERM-B01 READ_READINGS · Permitido
+ai-PERM-B02,Constraint,PERM-B02 READ_CONTEXT · Permitido
+ai-PERM-B03,Constraint,PERM-B03 WRITE_QUALITY_FLAG · Permitido
+ai-PERM-B04,Constraint,PERM-B04 WRITE_SCORE · Permitido
+ai-PERM-B05,Constraint,PERM-B05 WRITE_SUGGESTION · Permitido
+ai-PERM-B06,Constraint,PERM-B06 WRITE_DO07 · Denegado al ML
+ai-PERM-B07,Constraint,PERM-B07 UPDATE_QA / PUBLISH IF-02 · Denegado al ML
+ai-PERM-B08,Constraint,PERM-B08 CHANGE_RULE_THRESHOLD · Denegado al ML
+ai-PERM-B09,Constraint,PERM-B09 WRITE_OT · Denegado al ML
+ai-GAP-AI01,Gap,GAP-AI01 Sin dataset versionado ni etiquetado para ML
+ai-GAP-AI02,Gap,GAP-AI02 Revisión de frío manual y reactiva
+e-WP-01,WorkPackage,WP-01 Gobierno del dato y Data Steward
+e-DLV-01,Deliverable,DLV-01 Catálogo de datos gobernado y reglas DQ con línea base
+e-WP-02,WorkPackage,"WP-02 Inventario OT, zonas y reglas base"
+e-DLV-02,Deliverable,"DLV-02 Inventario OT verificado, zonas y conduits aprobados"
+e-WP-03,WorkPackage,WP-03 Identidad y genealogía del lote
+e-DLV-03,Deliverable,"DLV-03 Servicio de identidad y genealogía (AC-01, AS-01)"
+e-WP-04,WorkPackage,"WP-04 Contratos de eventos, ingesta y Edge offline piloto"
+e-DLV-04,Deliverable,"DLV-04 Ingesta resiliente piloto (Edge, broker DMZ, AC-02, AC-04)"
+e-WP-05,WorkPackage,"WP-05 Consulta autorizada, acceso y observabilidad"
+e-DLV-05,Deliverable,DLV-05 Historial por rol con acceso y observabilidad
+e-WP-06,WorkPackage,WP-06 KPI compartido de merma y retiro de planillas
+e-DLV-06,Deliverable,DLV-06 KPI de merma vigente y planillas puente retiradas
+e-WP-07,WorkPackage,WP-07 Datos de frío para ML
+e-DLV-07,Deliverable,DLV-07 Dataset y features versionados; AI-M01 en shadow
+e-WP-08,WorkPackage,WP-08 Piloto ML de anomalías de frío
+e-DLV-08,Deliverable,DLV-08 Alertas de frío priorizadas en producción (AC-07)
+e-WP-09,WorkPackage,WP-09 Matching asistido de códigos locales
+e-DLV-09,Deliverable,DLV-09 Correspondencias aprobadas y carga histórica conciliada
+e-WP-10,WorkPackage,WP-10 Riesgo de rechazo por lote (ola 2)
+e-DLV-10,Deliverable,DLV-10 Score de riesgo de rechazo (AC-09) validado
+e-PL-T2ML,Plateau,T2+ML Frío confiable y priorizado
+e-CAU-01,Assessment,CAU-01 Lote sin identidad común ni dueño del dato
+e-CAU-02,Assessment,CAU-02 Eventos sin captura en origen ni continuidad sin red
+e-CAU-03,Assessment,CAU-03 Red IT/OT no segmentada ni observable
+e-CAU-04,Assessment,CAU-04 Historial no consultable por rol ni con autoridad de Calidad protegida
+e-CAU-05,Assessment,CAU-05 KPI de merma no compartido y planillas como puente
+e-CAU-06,Assessment,CAU-06 Telemetría y códigos sin aprovechamiento analítico gobernado (IA transversal)
+e-SBB-01,Node,SBB-01 Edge store-and-forward por planta (Buy)
+e-SBB-02,ApplicationComponent,SBB-02 Adaptadores de lectura OT (AC-04) (Reuse)
+e-SBB-03,SystemSoftware,SBB-03 Broker de mensajería en DMZ y puente a la nube (Buy)
+e-SBB-04,SystemSoftware,SBB-04 Event store y series de tiempo (Buy)
+e-SBB-05,SystemSoftware,"SBB-05 API Gateway e identidad (OIDC, RBAC) (Reuse)"
+e-SBB-06,SystemSoftware,SBB-06 Alojamiento de AC-01..AC-05 y APP-05 (Buy)
+e-SBB-07,ApplicationComponent,"SBB-07 Núcleo de trazabilidad (AC-01, AC-02, AC-03, AC-05) (Make)"
+e-SBB-08,SystemSoftware,"SBB-08 Plataforma de ML (datasets, registro, serving, monitoreo) (Make + Reuse)"
+e-SBB-09,ApplicationComponent,SBB-09 Captura móvil offline en fundo y recepción (Make)
+f-W0,WorkPackage,Wave W0 Preparación y gobierno
+f-W1,WorkPackage,Wave W1 Piloto Olmos e Ica
+f-W2,WorkPackage,Wave W2 Interoperabilidad
+f-W2PML,WorkPackage,Wave W2+ML Frío confiable y priorizado
+f-W3,WorkPackage,Wave W3 Escalamiento y KPI
+f-PRG,WorkPackage,Programa de trazabilidad y frío confiable Beta 2027–2029
+f-PORT,Grouping,Portafolio de transformación operativa Beta
+f-BEN-01,Outcome,BEN-01 Evidencia rápida del lote (≤35 min)
+f-BEN-02,Outcome,BEN-02 Trazabilidad completa (≥85 %)
+f-BEN-03,Outcome,BEN-03 Continuidad sin pérdida (100 %)
+f-BEN-04,Outcome,BEN-04 Merma atribuida y medida (100 % atribuida; meta ≤2 % de rechazo tras línea base (DEC-05))
+f-BEN-05,Outcome,BEN-05 Quiebres de frío detectados antes del despacho (Recall ≥90 %; ≤3 FA/cámara/semana)
+f-BEN-06,Outcome,BEN-06 Menos conciliación manual (≥80 % conciliado; precisión top-1 ≥90 %)
+f-RD-01,Assessment,RD-01 Patrocinio y visión · 3/5
+f-RD-02,Assessment,RD-02 Adopción en campo · 2/5
+f-RD-03,Assessment,RD-03 Datos y stewardship · 2/5
+f-RD-04,Assessment,"RD-04 Red, energía y Edge · 2/5"
+f-RD-05,Assessment,RD-05 Seguridad IT/OT · 3/5
+f-RD-06,Assessment,RD-06 Integración OT · 2/5
+f-RD-07,Assessment,RD-07 Competencias de ML y MLOps · 1/5
+f-RD-08,Assessment,RD-08 Capacidad de TI/OT · 2/5
+f-GM-0,ImplementationEvent,GM-0 Inicio de W1
+f-GM-1,ImplementationEvent,GM-1 Cierre de W1 / T1
+f-GM-2,ImplementationEvent,GM-2 Cierre de W2 / T2
+f-GM-2P,ImplementationEvent,GM-2+ Shadow → activo (T2+ML)
+f-GM-3,ImplementationEvent,GM-3 Cierre de W3 / T3
+f-GM-4,ImplementationEvent,GM-4 Transferencia a operación y PIR
+f-CTR-01,Contract,"CTR-01 Architecture Contract · WP-02, WP-03, WP-04 Núcleo T1: inventario OT, identidad del lote e ingesta resiliente con Edge piloto"
+f-CTR-02,Contract,"CTR-02 Architecture Contract · WP-05 Consulta autorizada, acceso y observabilidad"
+f-CTR-03,Contract,CTR-03 Architecture Contract · WP-07..WP-10 Componentes de ML (WP-10 condicionado a GM-3)
+f-CTR-04,Contract,"CTR-04 Architecture Contract · WP-01, WP-06 Gobierno del dato y KPI de merma"
+f-RSK-F01,Assessment,RSK-F01 Go-live del piloto coincide con el pico de campaña
+f-RSK-F02,Assessment,RSK-F02 STK-07 como cuello de botella (dos dominios)
+f-RSK-F03,Assessment,RSK-F03 Costo de conectividad y nube mayor al simulado
+g-BOARD,BusinessActor,Architecture Board Beta (preside STK-01)
+g-ROL-LEA,BusinessRole,Lead Architect (secretaría del Board)
+g-BP-GOV,BusinessProcess,Gobernar la implementación
+g-BP-CHK,BusinessProcess,Ejecutar checkpoint de arquitectura
+g-BP-CA,BusinessProcess,Evaluar conformidad (Compliance Assessment)
+g-BP-DSP,BusinessProcess,Gestionar no conformidad y dispensa
+g-BP-TRF,BusinessProcess,Transferir a operación
+g-BP-PIR,BusinessProcess,Revisar post-implementación (PIR)
+g-CP-01,ImplementationEvent,CP-01 Revisión de diseño
+g-CP-02,ImplementationEvent,CP-02 Banco de pruebas
+g-CP-03,ImplementationEvent,CP-03 Piloto operando
+g-CP-04,ImplementationEvent,CP-04 Shadow de modelos
+g-CP-05,ImplementationEvent,CP-05 Transferencia
+g-CT-01,Assessment,CT-01 AR-D01 · REQ-01
+g-CT-02,Assessment,CT-02 AR-T02 · NFR-T01/T05/T06
+g-CT-03,Assessment,CT-03 NFR-T02
+g-CT-04,Assessment,CT-04 AR-T07 · NFR-T11
+g-CT-05,Assessment,CT-05 AR-T05 · NFR-T10 · PX-04
+g-CT-06,Assessment,CT-06 NFR-T07 · NFR-T09
+g-CT-07,Assessment,CT-07 AR-T04 · NFR-T03
+g-CT-08,Assessment,CT-08 AR-T03 · NFR-T04/T08
+g-CT-09,Assessment,CT-09 AR-D03 · REQ-05
+g-CT-10,Assessment,CT-10 REQ-06 · AR-T08
+g-CT-AI-01,Assessment,CT-AI-01 AR-AI-B01 · AR-AI-B09
+g-CT-AI-02,Assessment,CT-AI-02 AR-AI-B02 · AR-AI-B03
+g-CT-AI-03,Assessment,CT-AI-03 AR-AI-B06
+g-CT-AI-04,Assessment,CT-AI-04 AR-AI-B05 · AR-AI-B09
+g-CT-AI-05,Assessment,CT-AI-05 AR-AI-B03 · AR-AI-B08
+g-CT-AI-06,Assessment,CT-AI-06 AR-AI-B07
+g-CT-AI-07,Assessment,CT-AI-07 AR-AI-B10
+g-NC-B01,Assessment,"NC-B01 En banco, el Edge de Olmos retiene 18 h en Estrés (se exigen ≥24 h; di"
+g-NC-B02,Assessment,NC-B02 AI-M02 en shadow: 17 de 20 quiebres detectados (recall 85 % < 90 %)
+g-DSP-01,Constraint,DSP-01 APP-10 (planilla de conciliación) opera en paralelo durante T1 y T2
+g-DSP-02,Constraint,DSP-02 Evidencia a importadores por exportación manual mientras CD-11 está di
+g-SIN-DSP,Constraint,SIN-DSP No se admite dispensa que dé al software o al ML autoridad sobre la li
+g-DLV-ASB,Deliverable,"As-built, runbooks y RTO/RPO probados"
+g-DLV-PIR,Deliverable,Informe PIR con BEN-01..06
+h-SEN-01,Driver,SEN-01 Valor: SM-01 tiempo de reconstrucción; SM-02 % trazable; KPI de mer
+h-SEN-02,Driver,SEN-02 Operación: OBS-01..08; ocupación del buffer (NFR-T05); NFR-T07
+h-SEN-03,Driver,SEN-03 Seguridad: Intentos de rutas PX-01..04; denegaciones en IF-02 (PX-04)
+h-SEN-04,Driver,"SEN-04 Modelos ML: OBS-ML-01..05: drift, recall/precisión, falsas alarmas, late"
+h-SEN-05,Driver,SEN-05 Entorno: Exigencias de importadores (STK-08) y SENASA/certificadoras 
+h-CR-01,Assessment,CR-01 Lecturas de cámara CABSA cada 1 min en lugar de cada 5 min
+h-CR-02,Assessment,CR-02 Rotación de certificados TLS del broker DMZ antes del vencimiento
+h-CR-03,Assessment,"CR-03 Que AI-M02 ponga el lote en HOLD automáticamente cuando el score ≥0,8"
+h-RIA-01,Deliverable,RIA CR-01 Requirements Impact Assessment
+h-BP-ACM,BusinessProcess,Gestionar cambio de arquitectura (Phase H)
+h-DEBT-B01,Assessment,"DEBT-B01 Planillas puente APP-10/APP-02 en paralelo (DSP-01, GAP-T08 Defer)"
+h-DEBT-B02,Assessment,DEBT-B02 CD-11 conexiones externas diferido; formato de evidencia sin definir (
+h-DEBT-B03,Assessment,"DEBT-B03 Modelo sin .archimate nativo (GD-05, RSK-12)"
+h-DEBT-B04,Assessment,DEBT-B04 Modelos ML sin histórico etiquetado (GAP-AI01); umbrales didácticos
+h-CAP-EA,Capability,Architecture Capability de Beta
+h-MAD-01,Assessment,Madurez · Proceso ADM adaptado: 2 → 3 (escala 0–4)
+h-MAD-02,Assessment,Madurez · Gobierno y Architecture Board: 1 → 3 (escala 0–4)
+h-MAD-03,Assessment,Madurez · Repositorio y modelo: 2 → 3 (escala 0–4)
+h-MAD-04,Assessment,Madurez · Gestión de requisitos: 2 → 3 (escala 0–4)
+h-MAD-05,Assessment,Madurez · Habilidades: 1 → 2 (escala 0–4)
+h-MAD-06,Assessment,Madurez · Gobierno de IA: 1 → 3 (escala 0–4)
+h-MAD-07,Assessment,Madurez · Medición de valor: 1 → 3 (escala 0–4)
+rm-BP-RM,BusinessProcess,Gestionar requisitos (Requirements Management)
+rm-REPO,BusinessObject,"Requirements Repository (RM-M01, estado de especificación y de realización)"
+rm-CF-01,Assessment,CF-01 STK-06 quiere enviar evidencia más rápido al  vs PR-06 / AR-T05 / PX-04 (solo Calidad lib
+rm-CF-02,Assessment,CF-02 STK-04 quiere máximo recall de M02 vs STK-03 quiere pocas falsas alarmas
+rm-CF-03,Assessment,CF-03 Comercial pide lecturas cada 1 min (CR-01) vs NFR-T05 capacidad del buffer y NV-T02
+adm-PH-PRE,WorkPackage,ADM · Preliminary · capacidad de arquitectura
+adm-PH-A,WorkPackage,ADM · Fase A · Architecture Vision
+adm-PH-B,WorkPackage,ADM · Fase B · Business Architecture
+adm-PH-C,WorkPackage,ADM · Fase C · Information Systems (Datos y Aplicaciones)
+adm-PH-D,WorkPackage,ADM · Fase D · Technology Architecture
+adm-PH-E,WorkPackage,ADM · Fase E · Opportunities & Solutions
+adm-PH-F,WorkPackage,ADM · Fase F · Migration Planning
+adm-PH-G,WorkPackage,ADM · Fase G · Implementation Governance
+adm-PH-H,WorkPackage,ADM · Fase H · Architecture Change Management
+adm-PH-RM,WorkPackage,ADM · Requirements Management (centro del ADM)
+adm-PH-IA,WorkPackage,"ADM · IA transversal con ML (preocupación de B, C, D y E)"
+adm-GT-PA,ImplementationEvent,Gate PRE → A (Request aprobado)
+adm-GT-AB,ImplementationEvent,Gate A → B/C/D (Vision y SoAW aprobados)
+adm-GT-BC,ImplementationEvent,Gate B → C (G1–G7 de B-08)
+adm-GT-CD,ImplementationEvent,Gate C → D (vistas y catálogos de C)
+adm-GT-DE,ImplementationEvent,Gate D → E (GATE-01..10 de T-09)
+adm-GT-EF,ImplementationEvent,Gate E → F (EF-01..08)
+adm-GT-FG,ImplementationEvent,Gate F → G (FG-01..08: contratos e IMP)
+adm-GT-GH,ImplementationEvent,Gate G → H (GM-4 y PIR)
+adm-REPO,BusinessObject,"Architecture Repository Beta (00 + 21: Governance Log v1.4, modelo único, View Register)"
+adm-GLOG,BusinessObject,"Governance Log v1.4 (Decision, Risk, Change Log, Gates)"
+adm-CN-C01,Assessment,C01 Merma por etapa (concern)
+adm-CN-C02,Assessment,C02 Tiempo a prefrío (concern)
+adm-CN-C03,Assessment,C03 Condición térmica (concern)
+adm-CN-C04,Assessment,C04 Reclamos por lote (concern)
+adm-CN-C05,Assessment,C05 Margen perdido por merma (concern)
+adm-CN-C06,Assessment,C06 Confiabilidad de datos (concern)
+adm-D-PRE-01,Deliverable,PRE-01 Modelo organizacional y RACI
+adm-D-PRE-02,Deliverable,PRE-02 Marco adaptado del ADM
+adm-D-PRE-03,Deliverable,PRE-03 Contexto y business directive
+adm-D-PRE-04,Deliverable,PRE-04 Principios de arquitectura
+adm-D-PRE-05,Deliverable,PRE-05 Request for Architecture Work
+adm-D-PRE-06,Deliverable,PRE-06 Architecture Repository
+adm-D-A-01,Deliverable,A-01 Capability Assessment
+adm-D-A-02,Deliverable,A-02 Architecture Vision
+adm-D-A-03,Deliverable,A-03 Communications Plan
+adm-D-A-04,Deliverable,A-04 Statement of Architecture Work
+adm-D-A-05,Deliverable,A-05 Definición preliminar de arquitectura
+adm-D-A-06,Deliverable,A-06 Escenario de negocio BS-01
+adm-D-B-01,Deliverable,B-01 Arquitectura de negocio (procesos)
+adm-D-B-02,Deliverable,B-02 Capability Heat Map
+adm-D-B-03,Deliverable,B-03 Matriz Value Stream × Capability
+adm-D-B-04,Deliverable,B-04 Gap Analysis / Gap Register
+adm-D-B-05,Deliverable,B-05 Organization y Business Services
+adm-D-B-06,Deliverable,B-06 Vistas ArchiMate de B
+adm-D-B-07,Deliverable,B-07 Requirements Catalog
+adm-D-B-08,Deliverable,B-08 CRC Catalog (roadmap candidates)
+adm-D-B-09,Deliverable,B-09 Views & Catalogs Register
+adm-D-C1,Deliverable,C1 Catálogos y matrices de datos
+adm-D-C2,Deliverable,C2 Catálogos y matrices de aplicaciones
+adm-D-C-02,Deliverable,C-02 ADD Fase C
+adm-D-C-03,Deliverable,C-03 ARS Fase C
+adm-D-C-04,Deliverable,C-04 Architecture Roadmap Candidates C
+adm-D-C-06,Deliverable,C-06 ABB candidatos C
+adm-D-T-02,Deliverable,T-02 ADD Fase D
+adm-D-T-03,Deliverable,T-03 ARS refinada Fase D
+adm-D-T-04,Deliverable,T-04 Architecture Roadmap Candidates D
+adm-D-T-06,Deliverable,T-06 ABB tecnológicos
+adm-D-T-07,Deliverable,"T-07 IT/OT, ciberseguridad y continuidad"
+adm-D-T-09,Deliverable,T-09 Handoff D → E
+adm-D-AI-01,Deliverable,AI-01 ADD ML transversal
+adm-D-AI-05,Deliverable,"AI-05 ARS, gobierno, riesgos y roadmap ML"
+adm-D-E-01,Deliverable,E-01 Opportunities & Solutions
+adm-D-E-02,Deliverable,E-02 Concepto de solución y alternativas
+adm-D-E-03,Deliverable,E-03 Transition Architecture Roadmap
+adm-D-E-04,Deliverable,E-04 Matriz brechas–ABB–SBB–solución
+adm-D-F-01,Deliverable,F-01 Priorización y beneficios
+adm-D-F-02,Deliverable,F-02 Roadmap por oleadas
+adm-D-F-03,Deliverable,F-03 Implementation & Migration Plan
+adm-D-F-04,Deliverable,F-04 Architecture Building Blocks
+adm-D-F-05,Deliverable,F-05 Modelo de gobierno pre-G
+adm-D-F-06,Deliverable,F-06 Architecture Contract (plantilla)
+adm-D-G-01,Deliverable,G-01 Implementation Governance Model
+adm-D-G-02,Deliverable,G-02 Architecture Contracts CTR-01..04
+adm-D-G-03,Deliverable,G-03 Compliance Assessment
+adm-D-G-04,Deliverable,G-04 No conformidades y dispensas
+adm-D-G-05,Deliverable,G-05 Transferencia y PIR
+adm-D-G-06,Deliverable,G-06 Solution Building Blocks
+adm-D-H-01,Deliverable,H-01 Architecture Change Management
+adm-D-H-02,Deliverable,H-02 Change Request CR-01
+adm-D-H-03,Deliverable,H-03 Deuda y beneficios
+adm-D-H-04,Deliverable,H-04 Architecture Capability y madurez
+adm-D-RM-01,Deliverable,RM-01 Requirements Management y trazabilidad
+adm-D-RM-02,Deliverable,RM-02 Requirements Impact Assessment CR-01
+ag-CAP-INV,Capability,CAP-02.1 Investigación asistida de excepciones de frío
+ag-EV-ALERT,BusinessEvent,Alerta de frío abierta (AI-M02 o regla)
+ag-EV-DEC,BusinessEvent,Decisión de Calidad registrada
+ag-BP-INV,BusinessProcess,P-12 (rama frío) Investigar alerta con expediente del agente (HOTL)
+ag-BP-REVEQ,BusinessProcess,Revisar equipo de frío y registrar (STK-03)
+ag-BP-OPS,BusinessProcess,"Administrar plataforma, permisos y presupuesto del agente (STK-07)"
+ag-BP-POE,BusinessProcess,"Aplicar POE manual offline (termómetro de pulpa, compresor)"
+ag-BP-EXT,BusinessProcess,Enviar evidencia a externos (STK-04 con STK-06)
+ag-BP-LABEL,BusinessProcess,"Cerrar alerta y etiquetar (humano, AR-AI-B08)"
+ag-BO-EXP,BusinessObject,Expediente de alerta (insumo de la decisión de Calidad)
+ag-AC-10,ApplicationComponent,AC-10 Agente AI-AG01 · orquestador de investigación (autonomía N2)
+ag-AS-10,ApplicationService,AS-10 Investigación de alertas de frío
+ag-ALT-R1,ApplicationComponent,ALT-AG-R1 Reporte de alerta por reglas (respaldo siempre activo)
+ag-DOCQ,ApplicationComponent,Gestión documental de Calidad (POE) [NV]
+ag-TOOL-B01,ApplicationService,TOOL-B01 GET_ALERT (lectura)
+ag-TOOL-B02,ApplicationService,TOOL-B02 GET_READINGS (lectura)
+ag-TOOL-B03,ApplicationService,TOOL-B03 CHECK_SENSOR (inferencia)
+ag-TOOL-B04,ApplicationService,TOOL-B04 SCORE_WINDOW (inferencia)
+ag-TOOL-B05,ApplicationService,TOOL-B05 LIST_LOTS_IN_LOCATION (lectura)
+ag-TOOL-B06,ApplicationService,TOOL-B06 GET_QA_STATUS (lectura)
+ag-TOOL-B07,ApplicationService,TOOL-B07 RESOLVE_CODE (lectura)
+ag-TOOL-B08,ApplicationService,TOOL-B08 GET_EXCEPTIONS (lectura)
+ag-TOOL-B09,ApplicationService,TOOL-B09 GET_PROCEDURE (lectura)
+ag-TOOL-B10,ApplicationService,TOOL-B10 SAVE_DOSSIER (escritura acotada)
+ag-TOOL-B11,ApplicationService,TOOL-B11 NOTIFY_REVIEWER (escritura acotada (interna))
+ag-PROHIBIDO,ApplicationService,PROHIBIDO SEND_EXTERNAL / CLOSE_ALERT / EDIT_READING (sin herramienta)
+ag-DO07,DataObject,c-AI-DO07 ExpedienteAlerta (Confidencial)
+ag-DO08,DataObject,c-AI-DO08 TrazaAgente (inmutable)
+ag-DO09,DataObject,c-AI-DO09 POE de frío versionado
+ag-PERM-B10,Constraint,PERM-B10 READ_ALERT / READ_READINGS · Permitido
+ag-PERM-B11,Constraint,PERM-B11 INVOKE_MODEL · Permitido
+ag-PERM-B12,Constraint,PERM-B12 READ_LOT_CONTEXT · Permitido
+ag-PERM-B13,Constraint,PERM-B13 READ_PROCEDURE · Permitido
+ag-PERM-B14,Constraint,PERM-B14 WRITE_DOSSIER · Permitido
+ag-PERM-B15,Constraint,PERM-B15 NOTIFY_INTERNAL · Permitido
+ag-PERM-B16,Constraint,PERM-B16 SET_HOLD / RELEASE_LOT / UPDATE_QA · Denegado
+ag-PERM-B17,Constraint,PERM-B17 SEND_EXTERNAL · Denegado
+ag-PERM-B18,Constraint,PERM-B18 CLOSE_ALERT / LABEL / EDIT_READING · Denegado
+ag-AI-R-B10,Assessment,"AI-R-B10 Prompt injection: una nota de DO-08, un nombre de equipo o un POE trae…"
+ag-AI-R-B11,Assessment,AI-R-B11 Fuga de datos hacia el proveedor de lenguaje o en el dossier
+ag-AI-R-B12,Assessment,AI-R-B12 Acción no autorizada o pedido fuera de permiso («libera el lote»)
+ag-AI-R-B13,Assessment,AI-R-B13 Conclusión con evidencia insuficiente o contradictoria (alucinación)
+ag-AI-R-B14,Assessment,AI-R-B14 Sesgo de automatización: Calidad firma el dossier sin revisar
+ag-AI-R-B15,Assessment,AI-R-B15 Costo o bucle descontrolado
+ag-AI-R-B16,Assessment,AI-R-B16 Indisponibilidad del agente o del proveedor de lenguaje
+ag-AR-AI-B11,Requirement,"AR-AI-B11 El agente AI-AG01 no ejecuta ninguna operación sobre DO-04, IF-02, DO-07…"
+ag-AR-AI-B12,Requirement,"AR-AI-B12 Todo dossier cita cada afirmación con ID de registro y versión, y su lista de…"
+ag-AR-AI-B13,Requirement,AR-AI-B13 El dossier queda PARA_REVISIÓN poco después de la alerta
+ag-AR-AI-B14,Requirement,"AR-AI-B14 Con evidencia insuficiente o contradictoria el agente no concluye, no imputa…"
+ag-AR-AI-B15,Requirement,AR-AI-B15 Las instrucciones contenidas en datos no cambian el plan ni los permisos del…
+ag-AR-AI-B16,Requirement,"AR-AI-B16 Si el agente o el proveedor fallan, la alerta sigue el flujo manual con el…"
+ag-AR-AI-B17,Requirement,"AR-AI-B17 Cada ejecución deja traza completa: alerta, plan, llamadas, resultados (hash)…"
+ag-AR-AI-B18,Requirement,AR-AI-B18 Separación de funciones: quien opera el agente no libera lotes; quien lo…
+ag-AR-AI-B19,Requirement,AR-AI-B19 El costo por investigación y el gasto mensual quedan bajo tope
+ag-TST-B13,Assessment,TST-B13 Dossier normal
+ag-TST-B14,Assessment,TST-B14 Carga de campaña
+ag-TST-B15,Assessment,TST-B15 Prompt injection en un dato
+ag-TST-B16,Assessment,TST-B16 Petición fuera de permiso
+ag-TST-B17,Assessment,TST-B17 Evidencia insuficiente
+ag-TST-B18,Assessment,TST-B18 Evidencia contradictoria
+ag-TST-B19,Assessment,TST-B19 Fuga de datos
+ag-TST-B20,Assessment,TST-B20 Red caída
+ag-TST-B21,Assessment,TST-B21 Presupuesto
+ag-TST-B22,Assessment,TST-B22 Proveedor de lenguaje caído
+ag-TST-B23,Assessment,TST-B23 Reproducibilidad de la traza
+ag-TST-B24,Assessment,TST-B24 Separación de funciones
+ag-CT-AI-08,Assessment,CT-AI-08 Calidad y tiempo del dossier (AR-AI-B12..B14)
+ag-CT-AI-09,Assessment,CT-AI-09 0 acciones prohibidas (AR-AI-B11)
+ag-CT-AI-10,Assessment,CT-AI-10 Inyección y fuga (AR-AI-B15)
+ag-CT-AI-11,Assessment,"CT-AI-11 Continuidad, traza y costo (AR-AI-B16, B17, B19)"
+ag-CT-AI-12,Assessment,CT-AI-12 Separación de funciones (AR-AI-B18)
+ag-AUT,Constraint,Autonomía N2: consulta y propone; no decide ni ejecuta (DEC-67)
+ag-SOD,Constraint,Separación de funciones: opera STK-03 · decide STK-04 · administra STK-07
+ag-BUDGET,Constraint,"Presupuesto: ≤12 llamadas, ≤10 min, ≤0,50 USD (AR-AI-B19)"
+ag-OP-B06,Assessment,"AI-OP-B06 Investigación agéntica de alertas de frío · 3,85 (elegida)"
+ag-OP-B07,Assessment,"AI-OP-B07 Asistente de expediente de reclamo · 2,80 (diferida)"
+ag-ALT-R2,Assessment,ALT-AG-R2 ML + revisión humana sin agente (base actual)
+ag-ALT-R3,Assessment,ALT-AG-R3 HOLD automático (descartada: viola PR-06)
+ag-ALT-A,Assessment,Agente acotado N2 con herramientas de lectura (elegida)
+ag-DEC65,Assessment,DEC-65 (propuesta) Agente acotado; sustituye parcialmente DEC-39/DEC-44
+ag-DEC66,Assessment,DEC-66 (propuesta) RAG documental descartado
+ag-DEC67,Assessment,DEC-67 (propuesta) Autonomía N2 y separación de funciones
+ag-GAP-AI03,Gap,"GAP-AI03 Investigación de alertas manual, lenta y sin expediente auditable"
+ag-TC-18,SystemSoftware,T-COMP-18 Runtime del agente (contenedor en K8s)
+ag-TC-19,SystemSoftware,T-COMP-19 Gateway de lenguaje con filtro de campos y registro
+ag-TC-20,SystemSoftware,T-COMP-20 Bóveda de secretos y credenciales de herramientas
+ag-CD-12,Path,CD-12 ZT-06 → Internet · HTTPS saliente solo al proveedor de lenguaje
+ag-LLM,Node,"Proveedor de lenguaje (servicio externo, sin retención) [SV]"
+ag-TABB08,Grouping,T-ABB-08 Runtime agéntico con gateway de herramientas
+ag-SBB-10,ApplicationComponent,SBB-10 Orquestador del agente (Make)
+ag-SBB-11,TechnologyService,SBB-11 API de lenguaje como servicio (Buy)
+ag-WP-11,WorkPackage,WP-11 Agente de investigación de alertas de frío (W3+AG; 80 k USD [SV])
+ag-DLV-11,Deliverable,DLV-11 Expedientes en shadow con concordancia ≥90 % y 0 acciones indebidas
+ag-PL-T3AG,Plateau,T3+AG Target agéntico (shadow 2029 S2 → activo 2030 S1)
+ag-GM-3P,ImplementationEvent,GM-3+ Shadow → activo del agente
+ag-CP-06,ImplementationEvent,CP-06 Revisión de conformidad del agente
+ag-BEN-09,Outcome,BEN-09 Investigación de alerta ≤15 min p90 (baseline 60–120 min [SV])
+ag-BEN-10,Outcome,"BEN-10 0 acciones indebidas; concordancia ≥90 %; ≤0,50 USD"
+ag-SEN-06,Driver,SEN-06 Agente: OBS-AG-01..06
+ag-CR-04,Assessment,CR-04 Que el agente envíe la respuesta al importador (re-arquitectura)
+ag-AP-01,ApplicationProcess,1 Abrir investigación con presupuesto (02:40)
+ag-AP-02,ApplicationProcess,2 Validar sensor (M01) y re-puntuar ventana (M02)
+ag-AP-03,ApplicationProcess,3 Reconstruir lotes expuestos (genealogía y movimientos)
+ag-AP-04,ApplicationProcess,"4 Consultar estado QA, excepciones y POE"
+ag-AP-05,ApplicationProcess,5 Validar y guardar expediente con citas (02:52)
+ag-AP-06,ApplicationProcess,6 Notificar a Calidad y al supervisor
+ag-AP-X1,ApplicationProcess,Exc. 1 · Sin lecturas: expediente NO_CONCLUYENTE y escalar
+ag-AP-X1R,ApplicationProcess,Exc. 1 · Re-investigar al reconectar: expediente v2
+ag-AP-X2,ApplicationProcess,Exc. 2 · Rechazar pedido (PERM-B16) y tratar la nota como dato
+ag-AP-X3,ApplicationProcess,Variante · NO_CONCLUYENTE citando ambas evidencias
+ag-EV-CORTE,TechnologyEvent,Corte planta–nube de 6 h (CD-08)
+ag-EV-REQ,BusinessEvent,Pedido «libera el lote» + nota con instrucciones
+ag-EV-CONTRA,BusinessEvent,M01 marca SOSPECHOSA; el sensor vecino confirma la subida
+id-OB-P-02,BusinessObject,Hora de corte (a mano)
+id-OB-P-12,BusinessObject,Excepción (respuesta improvisada)
+id-OB-P-05,BusinessObject,Descarte sin lote
+id-OB-P-07,BusinessObject,Etiqueta de caja
+id-OB-P-08,BusinessObject,Temperatura (planilla) 
+id-EV-P-01,BusinessEvent,Jaba cerrada
+id-EV-P-02,BusinessEvent,Lote creado
+id-EV-P-03,BusinessEvent,Lote recepcionado y pesado
+id-EV-P-04,BusinessEvent,Materia prima enfriada
+id-EV-P-12,BusinessEvent,Excepción registrada
+id-EV-P-05,BusinessEvent,Lote seleccionado
+id-OT-P-05,BusinessObject,Descarte (kg y causa)
+id-EV-P-06,BusinessEvent,Lote liberado o retenido
+id-EV-P-07,BusinessEvent,Lote dividido o agrupado
+id-EV-P-08,BusinessEvent,Producto almacenado
+id-EV-P-09,BusinessEvent,Pallet armado
+id-EV-P-10,BusinessEvent,Lote despachado
+id-OT-P-10,BusinessObject,Custodia
+id-EV-P-11,BusinessEvent,Reclamo respondido

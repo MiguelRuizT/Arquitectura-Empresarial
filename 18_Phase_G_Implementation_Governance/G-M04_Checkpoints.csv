@@ -1,0 +1,9 @@
+﻿G-M04 Checkpoints de conformidad CP-01..CP-06 (CP-06 del agente) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,,,
+,,,,,
+ID,Checkpoint,Cuándo,Evidencia revisada,Responsable,Gate de F
+CP-01,Revisión de diseño,Antes de comprar SBB-01..03,Diseño detallado vs CL-01..CL-04; inventario OT (DLV-02),Lead Architect,GM-0
+CP-02,Banco de pruebas,Antes del piloto,"PT-01, PT-02, PT-03, PT-06, PT-07 en AMB-02",STK-07,GM-1
+CP-03,Piloto operando,Fin de T1 y T2,"SM-01..SM-04 medidos; PT-04, PT-05",STK-04 · STK-03,GM-1 / GM-2
+CP-04,Shadow de modelos,Fin de la campaña en shadow,TST-B01..B08; model card; matriz de confusión vs incidentes reales,STK-04 + Owner,GM-2+
+CP-05,Transferencia,Antes de operar,"As-built, runbooks, RTO/RPO probados, capacitación",STK-07,GM-4
+CP-06,Shadow del agente,Fin de la campaña en shadow (2029 S2) [SV],CT-AI-08..12; comparación con ALT-AG-R1 y con la investigación humana; trazas c-AI-DO08; reporte de costos,STK-04 + Owner técnico,GM-3+

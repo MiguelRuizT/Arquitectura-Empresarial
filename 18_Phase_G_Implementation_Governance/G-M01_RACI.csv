@@ -1,0 +1,17 @@
+﻿"G-M01 RACI de implementación, con las actividades del agente. Nota: «Operar el agente» lo hace el supervisor de turno (STK-03, fuera de esta tabla de gobierno); quien opera no libera, quien administra no decide (AR-AI-B18) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.",,,,,,,
+,,,,,,,
+Actividad,Sponsor (STK-01),Architecture Board,Lead Architect,Equipo de proyecto,STK-07 TI/OT · Owner del modelo,STK-04 Calidad,Data Steward
+Aprobar alcance e inversión,A,C,R,C,C,C,I
+Acordar contrato de arquitectura (CTR-01..03),C,A,R,C,C,C,C
+Ejecutar pruebas PT/TST,I,I,C,R,A,C,C
+Evaluar conformidad (CT),I,A,R,C,C,C,C
+Decidir dispensa,C,A,R,I,C,C,I
+Liberar o retener lote (HOLD),I,I,I,I,C,A/R,I
+Aprobar correspondencia en DO-07,I,I,C,I,C,C,A/R
+Pasar un modelo de shadow a activo,I,C,C,R,A,A,C
+Evaluar cambio estratégico (CR),A,R,R,C,C,C,C
+Operar el agente (lanzar o seguir una investigación),I,I,I,C,C,I,I
+Revisar el dossier y decidir HOLD/liberación,I,I,I,I,I,A/R,C
+"Administrar el agente (versiones, prompt, política, costo)",I,C,C,R,A,C,I
+Apagar el agente (kill switch),I,I,C,I,A/R,R,I
+Pasar el agente de shadow a activo (GM-3+),I,A,R,C,C,A,C

@@ -1,0 +1,9 @@
+﻿H-M03 Sensores de cambio SEN-01..SEN-06 (SEN-06 del agente) · Grupo 03 · Beta (arándano) · Repositorio Pre→H v0.7 · 11 de diciembre de 2026. Etiquetas: [HP] hecho del caso · [SV] supuesto por validar · [DE] decisión o diseño del grupo · [NV] no verificado · [IA] dato asistido por IA. Propuesta académica: nada está implantado ni aprobado por el Board salvo que se indique.,,,
+,,,
+ID,Familia,Indicador,Owner
+SEN-01,Valor,SM-01 tiempo de reconstrucción; SM-02 % trazable; KPI de merma (BEN-04),STK-04 · STK-01
+SEN-02,Operación,OBS-01..08; ocupación del buffer (NFR-T05); NFR-T07,STK-07
+SEN-03,Seguridad,Intentos de rutas PX-01..04; denegaciones en IF-02 (PX-04),STK-07 · STK-04
+SEN-04,Modelos ML,"OBS-ML-01..05: drift, recall/precisión, falsas alarmas, latencia, alertas sin etiqueta",Owner del modelo
+SEN-05,Entorno,Exigencias de importadores (STK-08) y SENASA/certificadoras (STK-09); formato de evidencia (REQ-03),STK-06
+SEN-06,Agente,"OBS-AG-01..06: tiempo de dossier, concordancia, intentos fuera de permiso, costo por investigación, tasa NO_CONCLUYENTE; deriva de calidad tras cambiar la versión del modelo de lenguaje",STK-04 · STK-07
